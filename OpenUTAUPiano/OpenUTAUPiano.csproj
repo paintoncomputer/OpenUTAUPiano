@@ -1,0 +1,90 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Avalonia">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Base">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Controls">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.Controls.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Controls.ColorPicker">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.Controls.ColorPicker.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.DesignerSupport">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.DesignerSupport.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Desktop">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.Desktop.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Dialogs">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.Dialogs.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.FreeDesktop">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.FreeDesktop.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.FreeDesktop.AtSpi">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.FreeDesktop.AtSpi.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.HarfBuzz">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.HarfBuzz.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Markup">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.Markup.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Markup.Xaml">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.Markup.Xaml.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Metal">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.Metal.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.MicroCom">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.MicroCom.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Native">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.Native.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.OpenGL">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.OpenGL.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Remote.Protocol">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.Remote.Protocol.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Skia">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.Skia.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Themes.Fluent">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.Themes.Fluent.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Vulkan">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.Vulkan.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Wayland">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.Wayland.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Win32">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.Win32.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Win32.Automation">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.Win32.Automation.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.X11">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\Avalonia.X11.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenUtau.Core">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\OpenUtau.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenUtau.Plugin.Builtin">
+      <HintPath>..\..\..\..\Downloads\OpenUtau-0.1.576\OpenUtau-0.1.576\OpenUtau\bin\Debug\net10.0-windows\OpenUtau.Plugin.Builtin.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
